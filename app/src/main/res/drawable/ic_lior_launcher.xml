@@ -8,7 +8,7 @@
     <path
         android:fillColor="#E02020"
         android:fillType="evenOdd"
-        android:pathData="M44,7 L64,7 L67,20 L74,23 L85,16 L99,30 L92,41 L95,49 L108,53 L108,73 L95,77 L92,85 L99,96 L85,110 L74,103 L67,106 L64,119 L44,119 L41,106 L34,103 L23,110 L9,96 L16,85 L13,77 L0,73 L0,53 L13,49 L16,41 L9,30 L23,16 L34,23 L41,20 Z"/>
+        android:pathData="M46,10 L62,10 L65,22 L73,25 L83,18 L94,29 L87,39 L90,47 L102,51 L102,67 L90,71 L87,79 L94,89 L83,100 L73,93 L65,96 L62,108 L46,108 L43,96 L35,93 L25,100 L14,89 L21,79 L18,71 L6,67 L6,51 L18,47 L21,39 L14,29 L25,18 L35,25 L43,22 Z"/>
     <path android:fillColor="#080808" android:pathData="M54,31 A23,23 0,1 0,54 77 A23,23 0,1 0,54 31 Z"/>
     <path android:fillColor="#E02020" android:pathData="M54,43 A11,11 0,1 0,54 65 A11,11 0,1 0,54 43 Z"/>
 </vector>
